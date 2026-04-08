@@ -1,0 +1,119 @@
+    body {
+        background-color: aqua;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        font-family: Arial;
+    }
+    
+    .jogo {
+        border: 8px solid #333;
+        box-shadow: 0 0 25px black;
+        width: 90vw;
+        height: 90vw;
+        max-width: 560px;
+        max-height: 560px;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .linha {
+        display: flex;
+        flex: 1;
+    }
+    
+    .casa {
+        flex: 1;
+        display: flex;
+        position: relative;
+    }
+    
+    .clara {
+        background: #f0d9b5;
+    }
+    
+    .escura {
+        background: #b58863;
+    }
+    
+    .peca {
+        /* Em vez de 50px fixo, usamos % para caber na casa */
+        width: 75%;
+        height: 75%;
+        border-radius: 50%;
+        margin: auto;
+        /* Tirei o margin-top fixo para não desalinhcar no mobile */
+    }
+    
+    .preta {
+        background: black;
+    }
+    
+    .vermelha {
+        background: white;
+    }
+    
+    .dama {
+        box-shadow: 0 0 20px rgb(255, 0, 0);
+        transform: scale(1.1);
+    }
+    
+    .selecionada {
+        outline: 5px solid rgb(17, 255, 37);
+    }
+    
+    button {
+        margin-top: 20px;
+        padding: 10px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        background: #0220a5;
+        color: rgb(255, 255, 255);
+        cursor: pointer;
+    }
+    
+    p {
+        margin-top: 15px;
+        font-size: 20px;
+        color: rgb(0, 0, 0);
+    }
+    
+    h1 {
+        margin-top: 15px;
+        font-size: 24px;
+        color: rgb(0, 0, 0);
+    }
+    
+    .descricao {
+        margin: 30px 10px;
+        padding: 20px;
+        /* Efeito de vidro transparente */
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        border-radius: 15px;
+        width: 90vw;
+        max-width: 500px;
+        text-align: center;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+    
+    .descricao h2 {
+        margin-top: 0;
+        color: #333;
+        font-size: 22px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    
+    .descricao p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #222;
+        text-align: justify;
+        margin-bottom: 0;
+    }
